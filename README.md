@@ -1,4 +1,3 @@
-# my_repo
 # Library Management System
 
 ## Overview
